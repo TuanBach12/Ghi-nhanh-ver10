@@ -339,3 +339,5 @@ body.dragging{user-select:none;-webkit-user-select:none;cursor:grabbing}
 [data-skin=chill][data-dark="1"] .due{color:#ffd77a}
 [data-skin=chill][data-dark="1"] .card,[data-skin=chill][data-dark="1"] .quad,[data-skin=chill][data-dark="1"] .tabc,[data-skin=chill][data-dark="1"] .seg{border-color:var(--line)}
 [data-skin=chill][data-dark="1"] #trash{background:var(--card)}
+
+html,body{touch-action:pan-x pan-y}

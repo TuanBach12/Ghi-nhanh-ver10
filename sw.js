@@ -1,4 +1,4 @@
-const C='ghinhanh-v18';
+const C='ghinhanh-v19';
 const F=['./','index.html','style.css','app.js','sync.js','firebase-config.js','manifest.json','icon-192.png','icon-512.png','apple-touch-icon.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
